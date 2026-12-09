@@ -1,17 +1,4 @@
-# Czech Journey — installation
-
-A static, dependency-free progressive web app. No account, API key, or backend required.
-
-## Install on iPhone (GitHub Pages)
-1. Extract this ZIP. Sign in to https://github.com and create a public repository named `czech-journey`.
-2. Upload the files inside this folder to the repository root (index.html must be at the root). Commit the files.
-3. In repository Settings > Pages, select Deploy from a branch, main, / (root), then Save.
-4. Open the published HTTPS URL shown in Pages on your iPhone using Safari.
-5. Tap Share > Add to Home Screen. Enable Open as Web App if offered, then Add.
-6. Open the icon while online once to allow offline caching. Test airplane mode afterwards.
-
-## Local testing on a PC
-Open index.html directly for a basic preview, or run `python -m http.server 8000` in this directory and open http://localhost:8000. Service workers require HTTPS or localhost, so a plain HTTP LAN address is not sufficient for full PWA functionality.
+# Czech Journey
 
 ## Usage
 - Today: change dates, mark activities complete, log actual minutes or use the timer, save notes and vocabulary counts.
